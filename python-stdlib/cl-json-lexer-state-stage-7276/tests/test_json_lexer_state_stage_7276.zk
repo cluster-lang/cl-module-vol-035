@@ -1,0 +1,10 @@
+// cl-json-lexer-state-stage-7276: Test Suite
+import "../jsn_7276.zk"
+
+fn test_run():
+    res := json_transition_7276(0, 34)
+    if res != 1: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-json-lexer-state-stage-7276!")

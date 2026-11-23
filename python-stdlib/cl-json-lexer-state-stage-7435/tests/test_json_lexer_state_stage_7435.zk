@@ -1,0 +1,10 @@
+// cl-json-lexer-state-stage-7435: Test Suite
+import "../jsn_7435.zk"
+
+fn test_run():
+    res := json_transition_7435(0, 34)
+    if res != 1: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-json-lexer-state-stage-7435!")

@@ -1,0 +1,10 @@
+// cl-json-lexer-state-stage-5894: Test Suite
+import "../jsn_5894.zk"
+
+fn test_run():
+    res := json_transition_5894(0, 34)
+    if res != 1: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-json-lexer-state-stage-5894!")

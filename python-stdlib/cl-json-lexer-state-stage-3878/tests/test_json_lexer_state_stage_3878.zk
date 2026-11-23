@@ -1,0 +1,10 @@
+// cl-json-lexer-state-stage-3878: Test Suite
+import "../jsn_3878.zk"
+
+fn test_run():
+    res := json_transition_3878(0, 34)
+    if res != 1: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-json-lexer-state-stage-3878!")
